@@ -4,7 +4,7 @@
 
 ## Pages
 
-- Dog Calorie & Feeding Calculator — https://big140730.github.io/bowlformula/ — daily calories (RER × MER), grams or cups per day, treats/main-food split (90/10), bag life and monthly food cost. Page last updated 2026-12-30.
+- Dog Calorie & Feeding Calculator — https://big140730.github.io/bowlformula/ — daily calories (RER × MER), grams or cups per day, treats/main-food split (90/10), bag life and monthly food cost. Page last updated 2027-01-01.
 - Puppy Weight Calculator — https://big140730.github.io/bowlformula/puppy-weight/ — estimated adult weight range from age in weeks, current weight and one of five adult size classes (Toy, Small, Medium, Large, Giant). Page last updated 2026-12-30.
 - Source repository — https://github.com/big140730/bowlformula
 
@@ -32,8 +32,8 @@
 ## Related printable PDF (Gumroad)
 
 - Senior Dog Health Tracker — printable 10-page PDF (US Letter and A4) for recording symptoms, medications and vet visits at home. $6.99 launch price (regular price shown $8.99) — https://bigdreamer52.gumroad.com/l/senior-dog-health-tracker
-- Free 1-page sample ($0+) — https://bigdreamer52.gumroad.com/l/senior-dog-daily-log-free-sample
-- Link facts: the Dog Calorie & Feeding Calculator page links to the paid tracker in its Senior life-stage promo and in the "More from BowlFormula" section. The Puppy Weight Calculator page does not link to Gumroad. The free sample is on Gumroad and is not currently linked from the calculator pages.
+- Free 1-page sample ($0+) — https://bigdreamer52.gumroad.com/l/senior-dog-daily-log-free-sample — "FREE 1-Page Sample — Senior Dog Daily Symptom & Potty Log (PDF)", one printable page (product ID ezzpu).
+- Link facts: the Dog Calorie & Feeding Calculator page links to the paid tracker and, directly below it, to the free 1-page sample in its Senior life-stage promo, and links to the paid tracker card plus a free-sample line in the "More from BowlFormula" section. The Puppy Weight Calculator page does not link to Gumroad.
 - The tracker is a paper log, not veterinary advice.
 
 ## Sources

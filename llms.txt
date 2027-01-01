@@ -1,0 +1,59 @@
+# BowlFormula — free dog calorie, feeding & puppy weight calculators
+
+> BowlFormula is a free, browser-only dog calculator site: a Dog Calorie & Feeding Calculator (RER × MER, 2021 AAHA life-stage factors) and a Puppy Weight Calculator (Salt et al. 2017 growth standards). No account, no ad script, no tracking — everything is calculated on your device. Results are nutrition and growth estimates, not veterinary advice; they do not diagnose, treat, or replace a veterinary examination.
+
+## Pages
+
+- Dog Calorie & Feeding Calculator — https://big140730.github.io/bowlformula/ — daily calories (RER × MER), grams or cups per day, treats/main-food split (90/10), bag life and monthly food cost. Page last updated 2026-12-30.
+- Puppy Weight Calculator — https://big140730.github.io/bowlformula/puppy-weight/ — estimated adult weight range from age in weeks, current weight and one of five adult size classes (Toy, Small, Medium, Large, Giant). Page last updated 2026-12-30.
+- Source repository — https://github.com/big140730/bowlformula
+
+## How the Dog Calorie & Feeding Calculator works
+
+- RER (kcal/day) = 70 × (body weight in kg)^0.75. Pounds to kg: divide by 2.205 (1 kg = 2.2046 lb).
+- MER (kcal/day) = RER × life-stage or activity factor (2021 AAHA Nutrition and Weight Management Guidelines, Box 1).
+- Factors used: Puppy under 4 months 3.0 · Puppy 4 months to adult 2.0 · Adult neutered/spayed 1.5 (range 1.4–1.6) · Adult intact 1.7 (1.6–1.8) · Adult inactive or obesity-prone 1.1 (1.0–1.2) · Adult light work 1.8 (1.6–2.0) · Adult moderate work 3.0 (2.0–5.0) · Senior (7+ years) typical activity 1.2 (1.0–1.4) · Weight loss 1.0 (enter target weight).
+- Senior factor note: AAHA has no separate senior factor. The calculator uses the neutered-adult midpoint (1.5) reduced by 20% → 1.2 × RER (range 1.0–1.4). Studies report a 20–30% decline in maintenance energy in senior dogs, and VCA cites 12–13%.
+- Where AAHA publishes a range, the midpoint is the headline number and the range is shown beside it. Categories are not stacked (choose one).
+- Food amount: grams = daily kcal ÷ (kcal per 100 g) × 100 · cups = daily kcal ÷ kcal per cup. kcal/100 g = kcal/kg ÷ 10. If the label gives only kcal/kg and grams per cup (default 100 g, typical kibble 80–120 g/cup): kcal/cup ≈ kcal/kg × grams per cup ÷ 1,000.
+- Treats: AAHA 2021 recommends a complete and balanced main diet make up at least 90% of daily calories, with treats, chews and toppers at 10% or less.
+- Bag life & cost: the bag's calories are divided by the daily main-food calories (the 90% portion); optional bag price gives cost per day and per month.
+- Worked examples: 10 kg neutered adult 590 kcal/day (range 551–630) · 30 kg senior dog 1,077 kcal/day (range 897–1,256) · 4 kg puppy under 4 months 594 kcal/day.
+
+## How the Puppy Weight Calculator works
+
+- Adult weight estimate = current weight ÷ share of adult weight reached at this age.
+- Likely range = current weight ÷ 75th percentile … current weight ÷ 25th percentile. A wider 10th–90th percentile range is also shown.
+- Growth standards: Salt C, Morris PJ, Wilson D, Lund EM, German AJ (2017) PLOS ONE — bodyweight records of more than 6 million young US dogs, five size classes (study models up to 40 kg). Tables run from 8 weeks to 18 months; ages between measured points are interpolated.
+- Median share of adult weight: 8 weeks Toy 27.8% / Small 23.3% / Medium 17.2% / Large 16.2% / Giant 12.8% · 26 weeks (6 mo) 72.0% / 72.2% / 69.0% / 68.9% / 64.4% · 52 weeks (1 yr) 87.9% / 90.4% / 91.2% / 91.4% / 92.0%.
+- Examples: large-class puppy, 12 weeks, 20 lb → about 72 lb adult (likely range 63–85 lb) · toy-class puppy, 8 weeks, 1.5 lb → about 5.4 lb adult.
+- Accuracy notes: the "double the weight at 16 weeks" shortcut landed within 20% of adult weight for about 64% of toy and 73% of small puppies in the same dataset. Males are often 5–10% heavier than females as adults; the tables average both. The Giant class is the least certain.
+
+## Related printable PDF (Gumroad)
+
+- Senior Dog Health Tracker — printable 10-page PDF (US Letter and A4) for recording symptoms, medications and vet visits at home. $6.99 launch price (regular price shown $8.99) — https://bigdreamer52.gumroad.com/l/senior-dog-health-tracker
+- Free 1-page sample ($0+) — https://bigdreamer52.gumroad.com/l/senior-dog-daily-log-free-sample
+- Link facts: the Dog Calorie & Feeding Calculator page links to the paid tracker in its Senior life-stage promo and in the "More from BowlFormula" section. The Puppy Weight Calculator page does not link to Gumroad. The free sample is on Gumroad and is not currently linked from the calculator pages.
+- The tracker is a paper log, not veterinary advice.
+
+## Sources
+
+- American Animal Hospital Association. 2021 AAHA Nutrition and Weight Management Guidelines — Box 1: Energy Requirement Calculations — https://www.aaha.org/wp-content/uploads/globalassets/02-guidelines/2021-nutrition-and-weight-management/resourcepdfs/nutritiongl_box1.pdf
+- American Animal Hospital Association. 2021 AAHA Nutrition and Weight Management Guidelines — Age-specific and Breed-specific Diets — https://www.aaha.org/resources/2021-aaha-nutrition-and-weight-management-guidelines/age-specific-and-breed-specific-diets/
+- Merck Veterinary Manual. Daily Maintenance Energy Requirements for Dogs and Cats — https://www.merckvetmanual.com/multimedia/table/daily-maintenance-energy-requirements-for-dogs-and-cats
+- Olson M. Energy Calculations: Gauging the Proper Caloric Intake for Patients. Today's Veterinary Nurse, 2022 — https://todaysveterinarynurse.com/nutrition/veterinary-energy-calculations-and-proper-caloric-intake/
+- World Small Animal Veterinary Association. Calorie Ranges for an Average Healthy Adult Dog in Ideal Body Condition (2020) — https://wsava.org/wp-content/uploads/2020/07/Calorie-Needs-for-Healthy-Adult-Dogs-updated-July-2020.pdf
+- Blanchard G, Priymenko N, Oh W-S. Nutrition and aging in dogs and cats: assessment and dietary strategies. J Vet Sci, 2025 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12520854/
+- VCA Animal Hospitals. Feeding Mature and Senior Dogs — https://vcahospitals.com/know-your-pet/feeding-mature-and-senior-dogs
+- Pet Nutrition Alliance. Calorie Calculator (weight-loss rate 1–2% of body weight per week; treats ≤ 10% of daily calories) — https://petnutritionalliance.org/resources/calorie-calculator/
+- Salt C et al. Growth standard charts for monitoring bodyweight in dogs of different sizes. PLOS ONE, 2017 — https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0182064
+- Salt C et al. (2017) supporting data, University of Liverpool DataCat (CC BY 4.0) — https://doi.org/10.17638/datacat.liverpool.ac.uk/377
+- Puppy Scale. Puppy Growth Standards: Open Tables by Size and Sex (CC BY 4.0 summaries of the Salt et al. 2017 data) — https://puppyscale.com/puppy-growth-standards/
+- American Kennel Club. Puppy Growth Chart: When Does My Puppy Finish Growing? — https://www.akc.org/expert-advice/puppy-information/when-does-my-puppy-finish-growing/
+
+## Limits (read before quoting)
+
+- Both calculators give estimates, not veterinary advice. An individual dog's needs can differ from any calculation by 30% or more (Pet Nutrition Alliance puts the spread at up to 50%). Recheck weight and body condition every 2–4 weeks and adjust the portion by about 10% at a time.
+- The calorie calculator does not diagnose obesity or set a weight-loss plan. Plans for more than a couple of kilograms should be set and monitored by a veterinarian.
+- The puppy calculator is a growth-curve estimate; the range is the range of the growth standard, not a confidence interval.
+- Privacy: no accounts, no cookies, no analytics, no server requests — nothing typed into either calculator is uploaded or stored.

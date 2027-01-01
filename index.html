@@ -195,6 +195,7 @@
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
+  "@id": "https://big140730.github.io/bowlformula/#webapp",
   "name": "BowlFormula Dog Calorie & Feeding Calculator",
   "url": "https://big140730.github.io/bowlformula/",
   "applicationCategory": "HealthApplication",
@@ -202,21 +203,44 @@
   "browserRequirements": "Requires JavaScript",
   "isAccessibleForFree": true,
   "inLanguage": "en",
-  "description": "Free dog calorie calculator using RER = 70 x (body weight in kg)^0.75 and AAHA 2021 life-stage factors, with daily grams or cups from a food's calorie content.",
+  "description": "Free dog calorie calculator using RER = 70 × (body weight in kg)^0.75 and AAHA 2021 life-stage factors, with daily grams or cups from a food's calorie content.",
+  "featureList": [
+    "RER = 70 × (kg)^0.75",
+    "2021 AAHA factors",
+    "kg & lb input",
+    "No data leaves your browser"
+  ],
+  "dateModified": "2027-01-01",
+  "publisher": {"@type": "Organization", "name": "BowlFormula", "url": "https://big140730.github.io/bowlformula/"},
+  "isPartOf": {"@id": "https://big140730.github.io/bowlformula/#website"},
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
 }
 </script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://big140730.github.io/bowlformula/#website",
+  "name": "BowlFormula",
+  "url": "https://big140730.github.io/bowlformula/",
+  "description": "Free dog calorie, feeding and puppy weight calculators. No account, no ad script, no tracking; everything is calculated on your device.",
+  "inLanguage": "en"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
   "@type": "FAQPage",
+  "@id": "https://big140730.github.io/bowlformula/#faq",
+  "url": "https://big140730.github.io/bowlformula/",
+  "inLanguage": "en",
   "mainEntity": [
-    {"@type": "Question", "name": "How many calories should my dog eat per day?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on weight, life stage and activity. For a typical adult dog the daily maintenance estimate (MER) is about 1.4-1.6 x RER if neutered or spayed, and 1.6-1.8 x RER if intact, where RER = 70 x (body weight in kg)^0.75. A 10 kg (22 lb) neutered adult lands near 550-630 kcal a day. Treat that as a starting point: healthy dogs of the same weight can differ by 30% or more, so weigh your dog every 2-4 weeks and adjust."}},
-    {"@type": "Question", "name": "What does RER times factor mean?", "acceptedAnswer": {"@type": "Answer", "text": "RER (resting energy requirement) is the energy a dog needs at rest: 70 x (body weight in kg)^0.75. To get the daily maintenance energy requirement (MER, also called DER), you multiply RER by a life-stage or activity factor from the 2021 AAHA Nutrition and Weight Management Guidelines: 3.0 for puppies under 4 months, 2.0 for puppies over 4 months, 1.4-1.6 for a neutered adult, 1.6-1.8 for an intact adult, 1.0-1.2 for an inactive or obesity-prone adult, and 1.0 for weight loss using the target weight. The categories are not added together: pick the one that fits and multiply once."}},
+    {"@type": "Question", "name": "How many calories should my dog eat per day?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on weight, life stage and activity. For a typical adult dog the daily maintenance estimate (MER) is about 1.4–1.6 × RER if neutered or spayed, and 1.6–1.8 × RER if intact, where RER = 70 × (body weight in kg)^0.75. A 10 kg (22 lb) neutered adult lands near 550–630 kcal a day. Treat that as a starting point: healthy dogs of the same weight can differ by 30% or more, so weigh your dog every 2–4 weeks and adjust."}},
+    {"@type": "Question", "name": "What does RER times factor mean?", "acceptedAnswer": {"@type": "Answer", "text": "RER (resting energy requirement) is the energy a dog needs at rest: 70 × (body weight in kg)^0.75. To get the daily maintenance energy requirement (MER, also called DER), you multiply RER by a life-stage or activity factor from the 2021 AAHA Nutrition and Weight Management Guidelines: 3.0 for puppies under 4 months, 2.0 for puppies over 4 months, 1.4–1.6 for a neutered adult, 1.6–1.8 for an intact adult, 1.0–1.2 for an inactive or obesity-prone adult, and 1.0 for weight loss using the target weight. The categories are not added together: pick the one that fits and multiply once."}},
     {"@type": "Question", "name": "How do I find my dog food's calorie content?", "acceptedAnswer": {"@type": "Answer", "text": "Look for the line called Calorie Content (calculated) ME on the bag or can. US labels usually print kcal/kg and sometimes kcal/cup or kcal/100 g. To convert, divide kcal/kg by 10 to get kcal/100 g: 3,600 kcal/kg is 360 kcal/100 g. If the label gives only kcal/kg and you want cups, weigh one cup of kibble in grams and multiply."}},
-    {"@type": "Question", "name": "How many grams are in a cup of dog food?", "acceptedAnswer": {"@type": "Answer", "text": "It varies with kibble size and density. Most dry foods weigh about 80-120 g per cup. That is why kcal/100 g or kcal/kg is the more precise figure. If you feed by cup, use the kcal/cup printed on the bag or weigh one cup of the food to work it out."}},
-    {"@type": "Question", "name": "Is this calculator right for senior dogs?", "acceptedAnswer": {"@type": "Answer", "text": "Senior dogs usually need fewer calories than young adults: studies report a 20-30% drop in maintenance energy, and VCA cites 12-13%. AAHA gives no separate senior factor, so this calculator uses 1.2 x RER (range 1.0-1.4), which is the neutered-adult midpoint reduced by 20%. Some very old or underweight dogs need more calories and protein, so ask your veterinarian."}},
-    {"@type": "Question", "name": "How should I use the weight-loss setting?", "acceptedAnswer": {"@type": "Answer", "text": "Enter your dog's target (ideal) weight instead of the current weight and choose Weight loss (1.0 x RER). AAHA 2021 bases weight-loss plans on ideal weight. AAHA notes that dogs in weight-loss studies averaged about 63 kcal/kg^0.75 per day, close to 0.9 x RER, so your vet may start slightly lower. Plans for more than a couple of kilograms should be set and monitored by a veterinarian, typically targeting 1-2% of body weight per week."}},
+    {"@type": "Question", "name": "How many grams are in a cup of dog food?", "acceptedAnswer": {"@type": "Answer", "text": "It varies with kibble size and density. Most dry foods weigh about 80–120 g per cup. That is why kcal/100 g or kcal/kg is the more precise figure. If you feed by cup, use the kcal/cup printed on the bag or weigh one cup of the food to work it out."}},
+    {"@type": "Question", "name": "Is this calculator right for senior dogs?", "acceptedAnswer": {"@type": "Answer", "text": "Senior dogs usually need fewer calories than young adults: studies report a 20–30% drop in maintenance energy, and VCA cites 12–13%. AAHA gives no separate senior factor, so this calculator uses 1.2 × RER (range 1.0–1.4), which is the neutered-adult midpoint reduced by 20%. Some very old or underweight dogs need more calories and protein, so ask your veterinarian."}},
+    {"@type": "Question", "name": "How should I use the weight-loss setting?", "acceptedAnswer": {"@type": "Answer", "text": "Enter your dog's target (ideal) weight instead of the current weight and choose Weight loss (1.0 × RER). AAHA 2021 bases weight-loss plans on ideal weight. AAHA notes that dogs in weight-loss studies averaged about 63 kcal/kg^0.75 per day, close to 0.9 × RER, so your vet may start slightly lower. Plans for more than a couple of kilograms should be set and monitored by a veterinarian, typically targeting 1–2% of body weight per week."}},
     {"@type": "Question", "name": "How much of the daily calories can be treats?", "acceptedAnswer": {"@type": "Answer", "text": "No more than about 10%. AAHA 2021 recommends that a complete and balanced main diet make up at least 90% of total intake, with treats, chews and toppers at 10% or less. The calculator shows a 10% treat allowance and the remaining 90% for main food."}},
     {"@type": "Question", "name": "Why does the result show a range?", "acceptedAnswer": {"@type": "Answer", "text": "The AAHA guidelines publish ranges for most life-stage factors rather than one number. This calculator uses the midpoint for the headline figure and shows the range beside it. It is the range of the factor, not a confidence interval, and individual dogs can still fall outside it."}},
     {"@type": "Question", "name": "How long will a bag of dog food last?", "acceptedAnswer": {"@type": "Answer", "text": "Divide the calories in the bag by your dog's daily main-food calories. The bag's calories equal its weight in grams times the food's kcal per gram (kcal per 100 g divided by 100, or kcal per kg divided by 1,000). If your label is in kcal per cup, the calculator converts the bag weight to cups using grams per cup (100 g is used when you leave it blank). The result uses the 90% main-food portion, because up to 10% of daily calories can come from treats."}},
